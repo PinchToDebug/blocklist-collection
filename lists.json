@@ -1,0 +1,913 @@
+[
+  {
+    "sources": [
+      {
+        "name": "StevenBlack",
+        "url": "https://github.com/StevenBlack/hosts"
+      },
+      {
+        "name": "OISD",
+        "url": "https://oisd.nl/"
+      },
+      {
+        "name": "Someone Who Cares",
+        "url": "https://someonewhocares.org/hosts/"
+      },
+      {
+        "name": "1Hosts",
+        "url": "https://github.com/badmojr/1Hosts"
+      },
+      {
+        "name": "AdAway",
+        "url": "https://adaway.org/"
+      },
+      {
+        "name": "AdGuard",
+        "url": "https://github.com/AdguardTeam/AdGuardSDNSFilter"
+      },
+      {
+        "name": "AnudeepND",
+        "url": "https://github.com/anudeepND/blacklist"
+      },
+      {
+        "name": "Peter Lowe",
+        "url": "https://pgl.yoyo.org/adservers/"
+      },
+      {
+        "name": "EasyList",
+        "url": "https://easylist.to/"
+      },
+      {
+        "name": "ShadowWhisperer",
+        "url": "https://github.com/ShadowWhisperer/BlockLists"
+      },
+      {
+        "name": "DandelionSprout",
+        "url": "https://github.com/DandelionSprout/adfilt"
+      },
+      {
+        "name": "RooneyMcNibNug",
+        "url": "https://github.com/RooneyMcNibNug/pihole-stuff"
+      },
+      {
+        "name": "Frogeye",
+        "url": "https://hostfiles.frogeye.fr/"
+      },
+      {
+        "name": "AssoEchap",
+        "url": "https://github.com/AssoEchap/stalkerware-indicators"
+      },
+      {
+        "name": "RPiList",
+        "url": "https://github.com/RPiList/specials"
+      },
+      {
+        "name": "PolishFiltersTeam",
+        "url": "https://github.com/PolishFiltersTeam/KADhosts"
+      },
+      {
+        "name": "CERT Polska",
+        "url": "https://cert.pl/en/warning-list/"
+      },
+      {
+        "name": "Phishing Army",
+        "url": "https://phishing.army/"
+      },
+      {
+        "name": "PhishDestroy",
+        "url": "https://github.com/phishdestroy/destroylist"
+      },
+      {
+        "name": "HaGeZi",
+        "url": "https://github.com/hagezi/dns-blocklists"
+      },
+      {
+        "name": "gieljnssns",
+        "url": "https://github.com/gieljnssns/Social-media-Blocklists"
+      },
+      {
+        "name": "Nick Oppen",
+        "url": "https://github.com/nickoppen/pihole-blocklists"
+      },
+      {
+        "name": "Perflyst",
+        "url": "https://github.com/Perflyst/PiHoleBlocklist"
+      },
+      {
+        "name": "Matomo",
+        "url": "https://github.com/matomo-org/referrer-spam-list"
+      },
+      {
+        "name": "The Firebog",
+        "url": "https://firebog.net/",
+        "type": "Mirror"
+      },
+      {
+        "name": "AdGuard Hostlists Registry",
+        "url": "https://github.com/AdguardTeam/HostlistsRegistry",
+        "type": "Registry"
+      }
+    ]
+  },
+  {
+    "name": "General",
+    "lists": [
+      {
+        "name": "StevenBlack Unified",
+        "description": "Combines several reputable hosts sources to block ads, trackers, and malware.",
+        "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts"
+      },
+      {
+        "name": "OISD Big",
+        "description": "Broad blocklist covering advertisements, tracking, malware, phishing, and other unwanted domains.",
+        "url": "https://big.oisd.nl"
+      },
+      {
+        "name": "OISD Small",
+        "description": "Broad blocklist covering advertisements, tracking, malware, phishing, and other unwanted domains.",
+        "url": "https://small.oisd.nl"
+      },
+      {
+        "name": "Someone Who Cares",
+        "description": "Blocks advertising, tracking, malware, and other unwanted domains.",
+        "url": "https://someonewhocares.org/hosts/zero/hosts"
+      },
+      {
+        "name": "WaLLy3K Personal",
+        "description": "Personal collection of domains associated with advertising, tracking, and unwanted content.",
+        "url": "https://v.firebog.net/hosts/static/w3kbl.txt"
+      },
+      {
+        "name": "1Hosts Lite",
+        "description": "A general-purpose DNS blocklist covering advertising, tracking, malware, and other unwanted domains. The Lite version prioritises compatibility and fewer false positives.",
+        "url": "https://badmojr.github.io/1Hosts/Lite/domains.txt"
+      },
+      {
+        "name": "ShadowWhisperer Chat",
+        "description": "Blocks chat dialog popups and widgets.",
+        "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Chat"
+      }
+    ]
+  },
+  {
+    "name": "Advertising",
+    "lists": [
+      {
+        "name": "AdAway",
+        "description": "Blocks advertising domains across websites and applications.",
+        "url": "https://adaway.org/hosts.txt"
+      },
+      {
+        "name": "AdGuard DNS Filter",
+        "description": "Blocks advertising, tracking, and other unwanted domains.",
+        "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
+      },
+      {
+        "name": "AdGuard Filter",
+        "description": "AdGuard-derived DNS filter for blocking advertising and tracking domains.",
+        "url": "https://v.firebog.net/hosts/AdguardDNS.txt"
+      },
+      {
+        "name": "ShadowWhisperer Ads",
+        "description": "Blocks advertisements, banners, push notifications, and widgets.",
+        "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads"
+      },
+      {
+        "name": "AnudeepND Adservers",
+        "description": "A curated hosts list covering advertising, tracking, malware, and other unsafe domains.",
+        "url": "https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt"
+      },
+      {
+        "name": "Peter Lowe's Ad and Tracking List",
+        "description": "A long-running list of advertising and tracking domains maintained by Peter Lowe.",
+        "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext"
+      },
+      {
+        "name": "Anti-Adblock GetAdmiral",
+        "description": "Targets domains associated with anti-adblock scripts and services. DNS conversion may produce false positives or parsing issues.",
+        "url": "https://v.firebog.net/hosts/Admiral.txt"
+      },
+      {
+        "name": "AdGuard DNS Popup Hosts filter",
+        "description": "Filter includes rules for sites that open in a new window, composed from AdGuard, EasyList, ABPindo filters and improved for compatibility with DNS-level pop-up blocking.",
+        "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt"
+      }
+    ]
+  },
+  {
+    "name": "Tracking",
+    "lists": [
+      {
+        "name": "EasyPrivacy",
+        "description": "Blocks tracking scripts, analytics services, and other privacy-invasive domains.",
+        "url": "https://v.firebog.net/hosts/Easyprivacy.txt"
+      },
+      {
+        "name": "ShadowWhisperer Tracking",
+        "description": "Blocks analytics, diagnostics, location tracking, metrics, and public IP detection.",
+        "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking"
+        },
+      {
+        "name": "Rooney SNAFU",
+        "description": "Blocks domains associated with tracking, telemetry, and other unwanted network activity.",
+        "url": "https://raw.githubusercontent.com/RooneyMcNibNug/pihole-stuff/master/SNAFU.txt"
+      },
+      {
+        "name": "Matomo Referrer Spam",
+        "description": "Blocks domains associated with referrer spam targeting Matomo analytics.",
+        "url": "https://raw.githubusercontent.com/matomo-org/referrer-spam-blacklist/master/spammers.txt"
+      },
+      {
+        "name": "Frogeye First-Party Trackers",
+        "description": "Blocks domains used to disguise third-party tracking as first-party requests.",
+        "url": "https://hostfiles.frogeye.fr/firstparty-trackers.txt"
+      }
+    ]
+  },
+  {
+    "name": "Security",
+    "subcategories": [
+      {
+        "name": "Malware",
+        "description": "Blocks domains associated with malware distribution, malicious infrastructure, and harmful software.",
+        "lists": [
+          {
+            "name": "RPiList Malware",
+            "description": "Blocks domains associated with malware and malicious activity.",
+            "url": "https://v.firebog.net/hosts/RPiList-Malware.txt"
+          },
+          {
+            "name": "URLhaus (mirrored)",
+            "description": "Blocks domains associated with malware distribution, based on abuse.ch URLhaus data.",
+            "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt"
+          },
+          {
+            "name": "Dandelion Sprout Anti-Malware",
+            "description": "Blocks malware-related domains, malicious redirects, and malware distribution infrastructure.",
+            "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt"
+          },
+          {
+            "name": "uBlock₀ filters – Badware risks",
+            "description": "Sites known to expose users to adware, crapware, malware, and other security risks.",
+            "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt"
+          },
+          {
+            "name": "ShadowWhisperer Malware",
+            "description": "Blocks malware, hijackers, phishing, potentially unwanted programs, and malicious redirects.",
+            "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware"
+          }
+        ]
+      },
+      {
+        "name": "Phishing",
+        "description": "Blocks domains associated with phishing attacks, credential theft, and fraudulent websites.",
+        "lists": [
+          {
+            "name": "Phishing Army Extended",
+            "description": "Blocks known phishing domains and malicious websites.",
+            "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt"
+          },
+          {
+            "name": "Malware Filter Phishing",
+            "description": "Blocks domains identified as phishing threats.",
+            "url": "https://malware-filter.gitlab.io/malware-filter/phishing-filter.txt"
+          },
+          {
+            "name": "PhishDestroy Primary Active",
+            "description": "Curated phishing and scam domains with active-domain verification.",
+            "url": "https://cdn.jsdelivr.net/gh/phishdestroy/destroylist@main/rootlist/formats/primary_active/hosts.txt"
+          },
+          {
+            "name": "CERT Polska Warning List",
+            "description": "Blocks active phishing and fraudulent domains identified by CERT Polska, Poland's national cybersecurity incident response team.",
+            "url": "https://hole.cert.pl/domains/v2/domains_hosts.txt"
+          },
+          {
+            "name": "Phishing URL Blocklist (PhishTank and OpenPhish)",
+            "description": "Blocklist of phishing websites, based on PhishTank and OpenPhish lists",
+            "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt"
+          }
+        ]
+      },
+      {
+        "name": "Scams & Fraud",
+        "description": "Blocks fraudulent websites, deceptive services, scam domains, and suspicious online shops.",
+        "lists": [
+          {
+            "name": "HaGeZi Fake",
+            "description": "Blocks fake websites, fraudulent domains, and deceptive online services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt"
+          },
+          {
+            "name": "HaGeZi Fake",
+            "description": "List for blocking untrustworthy websites.",
+            "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt"
+          },
+          {
+            "name": "KADhosts",
+            "description": "Blocks domains associated with scams, fraudulent shops, malicious websites and deceptive SMS subscriptions, with a focus on Polish internet threats.",
+            "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt"
+          }
+        ]
+      },
+      {
+        "name": "Stalkerware",
+        "description": "Specialised threat-intelligence indicators associated with stalkerware and surveillance applications.",
+        "lists": [
+          {
+            "name": "AssoEchap Stalkerware Indicators",
+            "description": "Blocks known command-and-control domains associated with stalkerware applications. A specialised threat-intelligence feed; coverage is not comprehensive.",
+            "url": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts"
+          }
+        ]
+      },
+      {
+        "name": "Cryptocurrency",
+        "description": "Blocks cryptocurrency-related domains, including crypto-mining services.",
+        "lists": [
+          {
+            "name": "Prigent Crypto",
+            "description": "Blocks cryptocurrency-related domains, including crypto-mining and related unwanted services.",
+            "url": "https://v.firebog.net/hosts/Prigent-Crypto.txt"
+          }
+        ]
+      },
+      {
+        "name": "Domain Squatting",
+        "description": "Blocks domains associated with domain squatting, typosquatting, and deceptive domain registrations.",
+        "lists": [
+          {
+            "name": "ShadowWhisperer Typo",
+            "description": "Blocks domains associated with domain squatting and deceptive domain registrations.",
+            "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Typo"
+          },
+          {
+            "name": "RPiList DomainSquatting 1",
+            "description": "Blocks domains associated with domain squatting and deceptive domain registrations.",
+            "url": "https://raw.githubusercontent.com/RPiList/specials/refs/heads/master/Blocklisten/DomainSquatting1"
+          },
+          {
+            "name": "RPiList DomainSquatting 2",
+            "description": "Blocks domains associated with domain squatting and deceptive domain registrations.",
+            "url": "https://raw.githubusercontent.com/RPiList/specials/refs/heads/master/Blocklisten/DomainSquatting2"
+          },
+          {
+            "name": "RPiList DomainSquatting 3",
+            "description": "Blocks domains associated with domain squatting and deceptive domain registrations.",
+            "url": "https://raw.githubusercontent.com/RPiList/specials/refs/heads/master/Blocklisten/DomainSquatting3"
+          },
+          {
+            "name": "RPiList DomainSquatting 4",
+            "description": "Blocks domains associated with domain squatting and deceptive domain registrations.",
+            "url": "https://raw.githubusercontent.com/RPiList/specials/refs/heads/master/Blocklisten/DomainSquatting4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+  "name": "Platforms & Services",
+  "description": "Platform-specific DNS blocklists for online services, social networks, messaging platforms, video services, and gaming platforms.",
+  "subcategories": [
+    {
+      "name": "Video & Streaming",
+      "lists": [
+        {
+          "name": "YouTube",
+          "description": "Blocks YouTube-related domains and services.",
+          "url": "https://raw.githubusercontent.com/gieljnssns/Social-media-Blocklists/master/pihole-youtube.txt"
+        }
+      ]
+    },
+    {
+      "name": "Social Networks",
+      "lists": [
+        {
+          "name": "HaGeZi Social Networks",
+          "description": "Blocks domains used by major social networks, including Facebook, Instagram, TikTok, X, and Snapchat. Does not target messaging apps or streaming platforms.",
+          "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/social.txt"
+        },
+        {
+          "name": "Facebook",
+          "description": "Blocks Facebook-related domains.",
+          "url": "https://raw.githubusercontent.com/gieljnssns/Social-media-Blocklists/master/pihole-facebook.txt"
+        },
+        {
+          "name": "Instagram",
+          "description": "Blocks Instagram-related domains.",
+          "url": "https://raw.githubusercontent.com/gieljnssns/Social-media-Blocklists/master/pihole-instagram.txt"
+        },
+        {
+          "name": "TikTok",
+          "description": "Blocks TikTok-related domains.",
+          "url": "https://raw.githubusercontent.com/gieljnssns/Social-media-Blocklists/master/pihole-tiktok.txt"
+        },
+        {
+          "name": "Snapchat",
+          "description": "Blocks Snapchat-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-snapchat.txt"
+        },
+        {
+          "name": "X / Twitter",
+          "description": "Blocks X and Twitter-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-taringa.txt"
+        },
+        {
+          "name": "Reddit",
+          "description": "Blocks Reddit-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-reddit.txt"
+        },
+        {
+          "name": "DeviantArt",
+          "description": "Blocks DeviantArt-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-deviantart.txt"
+        },
+        {
+          "name": "MySpace",
+          "description": "Blocks MySpace-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-myspace.txt"
+        },
+        {
+          "name": "Renren",
+          "description": "Blocks Renren-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-renren.txt"
+        },
+        {
+          "name": "The Dots",
+          "description": "Blocks The Dots professional networking platform.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-the-dots.txt"
+        }
+      ]
+    },
+    {
+      "name": "Messaging & Communities",
+      "lists": [
+        {
+          "name": "Discord",
+          "description": "Blocks Discord-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-discord.txt"
+        },
+        {
+          "name": "WhatsApp",
+          "description": "Blocks WhatsApp-related domains.",
+          "url": "https://raw.githubusercontent.com/gieljnssns/Social-media-Blocklists/master/pihole-whatsapp.txt"
+        },
+        {
+          "name": "Telegram",
+          "description": "Blocks Telegram-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-telegram.txt"
+        },
+        {
+          "name": "Messenger",
+          "description": "Blocks Facebook Messenger-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-messenger.txt"
+        },
+        {
+          "name": "Signal",
+          "description": "Blocks Signal-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-signal.txt"
+        },
+        {
+          "name": "Viber",
+          "description": "Blocks Viber-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-viber.txt"
+        },
+        {
+          "name": "KakaoTalk",
+          "description": "Blocks Kakao-related domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-kakao.txt"
+        },
+        {
+          "name": "YY",
+          "description": "Blocks YY-related communication and community domains.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-yy.txt"
+        }
+      ]
+    },
+    {
+      "name": "Gaming Platforms",
+      "lists": [
+        {
+          "name": "Steam",
+          "description": "Blocks Steam-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-steam.txt"
+        },
+        {
+          "name": "Epic Games",
+          "description": "Blocks Epic Games-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-epicgames.txt"
+        },
+        {
+          "name": "Roblox",
+          "description": "Blocks Roblox-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-roblox.txt"
+        },
+        {
+          "name": "Minecraft",
+          "description": "Blocks Minecraft-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-minecraft.txt"
+        },
+        {
+          "name": "Nintendo",
+          "description": "Blocks Nintendo-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-nintendo.txt"
+        },
+        {
+          "name": "Electronic Arts",
+          "description": "Blocks EA-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-ea.txt"
+        },
+        {
+          "name": "Ubisoft",
+          "description": "Blocks Ubisoft-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-ubisoft.txt"
+        },
+        {
+          "name": "Riot Games",
+          "description": "Blocks Riot Games-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-riotgames.txt"
+        },
+        {
+          "name": "Blizzard Entertainment",
+          "description": "Blocks Blizzard-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-blizzard.txt"
+        },
+        {
+          "name": "Activision",
+          "description": "Blocks Activision-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-activision.txt"
+        },
+        {
+          "name": "Rockstar Games",
+          "description": "Blocks Rockstar Games-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-rockstargames.txt"
+        },
+        {
+          "name": "GOG",
+          "description": "Blocks GOG-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-gog.txt"
+        },
+        {
+          "name": "Square Enix",
+          "description": "Blocks Square Enix-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-square-enix.txt"
+        },
+        {
+          "name": "Take-Two Interactive",
+          "description": "Blocks Take-Two Interactive-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-take-twoInteractive.txt"
+        },
+        {
+          "name": "War Thunder",
+          "description": "Blocks War Thunder-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-warthunder.txt"
+        },
+        {
+          "name": "Unknown Worlds",
+          "description": "Blocks Unknown Worlds-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-unknownworlds.txt"
+        },
+        {
+          "name": "Zynga",
+          "description": "Blocks Zynga-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-zynga.txt"
+        },
+        {
+          "name": "Tencent",
+          "description": "Blocks Tencent-related domains and services.",
+          "url": "https://nickoppen.github.io/pihole-blocklists/blocklist-tencent.txt"
+        }
+      ]
+    }
+    ]
+  },
+  {
+    "name": "Devices & Brands",
+    "subcategories": [
+      {
+        "name": "Smart TVs",
+        "lists": [
+          {
+            "name": "Perflyst SmartTV",
+            "description": "Blocks advertising and tracking domains associated with smart TVs and connected television platforms.",
+            "url": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt"
+          },
+          {
+            "name": "Amazon Fire TV",
+            "description": "Blocks advertising and tracking domains associated with Fire TV.",
+            "url": "https://perflyst.github.io/PiHoleBlocklist/AmazonFireTV.txt"
+          }
+        ]
+      },
+      {
+        "name": "Amazon",
+        "lists": [
+          {
+            "name": "HaGeZi Amazon",
+            "description": "Blocks selected Amazon-related domains, including telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.amazon.txt"
+          }
+        ]
+      },
+      {
+        "name": "Apple",
+        "lists": [
+          {
+            "name": "HaGeZi Apple",
+            "description": "Blocks selected Apple-related telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.apple.txt"
+          },
+           {
+            "name": "ShadowWhisperer Apple",
+            "description": "Blocks selected Apple bloatware domains.",
+            "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Apple"
+          }
+        ]
+      },
+      {
+        "name": "Huawei",
+        "lists": [
+          {
+            "name": "HaGeZi Huawei",
+            "description": "Blocks selected Huawei-related telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.huawei.txt"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "lists": [
+          {
+            "name": "HaGeZi Windows & Office",
+            "description": "Blocks selected Windows and Microsoft Office telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.winoffice.txt"
+          },
+           {
+            "name": "ShadowWhisperer Microsoft",
+            "description": "Blocks selected Microsoft apps, Bing, bloatware, and tiles.",
+            "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Microsoft"
+          }
+        ]
+      },
+      {
+        "name": "Samsung",
+        "lists": [
+          {
+            "name": "HaGeZi Samsung",
+            "description": "Blocks selected Samsung-related telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.samsung.txt"
+          }
+        ]
+      },
+      {
+        "name": "TikTok",
+        "lists": [
+          {
+            "name": "HaGeZi TikTok",
+            "description": "Blocks TikTok-related domains.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.txt"
+          },
+          {
+            "name": "HaGeZi TikTok Extended",
+            "description": "Extended blocking of TikTok-related domains and services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.extended.txt"
+          }
+        ]
+      },
+      {
+        "name": "LG",
+        "lists": [
+          {
+            "name": "HaGeZi LG webOS",
+            "description": "Blocks selected LG webOS telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.lgwebos.txt"
+          }
+        ]
+      },
+      {
+        "name": "Roku",
+        "lists": [
+          {
+            "name": "HaGeZi Roku",
+            "description": "Blocks selected Roku telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.roku.txt"
+          }
+        ]
+      },
+      {
+        "name": "Vivo",
+        "lists": [
+          {
+            "name": "HaGeZi Vivo",
+            "description": "Blocks selected Vivo-related telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.vivo.txt"
+          }
+        ]
+      },
+      {
+        "name": "OPPO & Realme",
+        "lists": [
+          {
+            "name": "HaGeZi OPPO & Realme",
+            "description": "Blocks selected OPPO and Realme telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.oppo-realme.txt"
+          }
+        ]
+      },
+      {
+        "name": "Xiaomi",
+        "lists": [
+          {
+            "name": "HaGeZi Xiaomi",
+            "description": "Blocks selected Xiaomi-related telemetry and unwanted services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.xiaomi.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "HaGeZi",
+    "description": "Additional DNS blocklists maintained by HaGeZi.",
+    "subcategories": [
+      {
+        "name": "Multi Tiers",
+        "description": "General-purpose blocklists with increasing blocking coverage and strictness. Use one tier rather than combining them.",
+        "notice": "Choose only one!",
+        "lists": [
+          {
+            "name": "HaGeZi Multi Light",
+            "description": "A lighter list designed to provide broad protection with a lower risk of false positives.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt"
+          },
+          {
+            "name": "HaGeZi Multi Normal",
+            "description": "A balanced list covering advertising, tracking, malware, and other unwanted domains.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt"
+          },
+          {
+            "name": "HaGeZi Multi Pro",
+            "description": "A more comprehensive list with additional protection against unwanted and potentially harmful domains.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt"
+          },
+          {
+            "name": "HaGeZi Multi Pro++",
+            "description": "A stricter list with broader blocking coverage and a higher possibility of false positives.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt"
+          },
+          {
+            "name": "HaGeZi Multi Ultimate",
+            "description": "The most comprehensive tier, intended for users who accept more aggressive blocking.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt"
+          }
+        ]
+      },
+      {
+        "name": "Multi Mini Tiers",
+        "description": "Smaller versions of the corresponding HaGeZi tiers.",
+        "notice": "Choose only one!",
+        "lists": [
+          {
+            "name": "HaGeZi Multi Pro Mini",
+            "description": "A smaller version of the Pro list.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt"
+          },
+          {
+            "name": "HaGeZi Multi Pro++ Mini",
+            "description": "A smaller version of the Pro++ list.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.mini.txt"
+          },
+          {
+            "name": "HaGeZi Multi Ultimate Mini",
+            "description": "A smaller version of the Ultimate list.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.mini.txt"
+          }
+        ]
+      },
+      {
+        "name": "Threat Intelligence Feeds",
+        "description": "Additional feeds focused on threat intelligence and malicious infrastructure.",
+        "notice": "Choose only one!",
+        "lists": [
+          {
+            "name": "HaGeZi TIF",
+            "description": "Threat Intelligence Feeds list covering malicious domains and infrastructure.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt"
+          },
+          {
+            "name": "HaGeZi TIF Medium",
+            "description": "A less extensive version of the Threat Intelligence Feeds list.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.medium.txt"
+          },
+          {
+            "name": "HaGeZi TIF Mini",
+            "description": "A smaller version of the Threat Intelligence Feeds list.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt"
+          }
+        ]
+      },
+      {
+        "name": "Gambling",
+        "description": "Blocks gambling-related sites.",
+        "notice": "Choose only one!",
+        "lists": [
+          {
+            "name": "HaGeZi Gambling",
+            "description": "Blocks gambling-related sites.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt"
+          },
+          {
+            "name": "HaGeZi Gambling Medium",
+            "description": "A medium-sized version for ad blockers that have trouble with the full gambling list. Only contains domains from the full list that appear on Top 1M/10M lists (Umbrella, Cloudflare, Tranco, Chrome, BuiltWith, Majestic, DomCop, NetAPI).",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.medium.txt"
+          },
+          {
+            "name": "HaGeZi Gambling Mini",
+            "description": "A size-optimized version of the Gambling Medium list. Built the same way, but against a smaller selection of the Top 1M/10M lists.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.mini.txt"
+          }
+        ]
+      },
+      {
+        "name": "Additional Protection",
+        "lists": [
+          {
+            "name": "HaGeZi Pop-Up Ads",
+            "description": "Blocks domains associated with pop-up advertising.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/popupads.txt"
+          },
+          {
+            "name": "HaGeZi NRD7",
+            "description": "Blocks newly registered domains within a seven-day window.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/nrd7.txt"
+          },
+          {
+            "name": "HaGeZi NRD 8-14",
+            "description": "Blocks domains registered within the previous 8 to 14 days.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/nrd14-8.txt"
+          },
+          {
+            "name": "HaGeZi DGA7",
+            "description": "Blocks domains associated with domain generation algorithms from the past 7 days.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/dga7.txt"
+          },
+          {
+            "name": "HaGeZi DGA14",
+            "description": "Blocks domains associated with domain generation algorithms from the past 14 days.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/dga14.txt"
+          },
+          {
+            "name": "HaGeZi DGA30",
+            "description": "Blocks domains associated with domain generation algorithms from the past 30 days.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/dga30.txt"
+          },
+          {
+            "name": "HaGeZi Dynamic DNS",
+            "description": "Blocks selected dynamic DNS providers and domains.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/dyndns.txt"
+          },
+          {
+            "name": "HaGeZi Badware Hoster",
+            "description": "Blocks domains associated with hosting providers used for malicious or unwanted content.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/hoster.txt"
+          },
+          {
+            "name": "HaGeZi Abused TLDs",
+            "description": "Blocks selected top-level domains frequently associated with spam and abuse.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/spam-tlds-adblock.txt"
+          },
+          {
+            "name": "HaGeZi DoH & VPN Bypass",
+            "description": "Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt"
+          },
+          {
+            "name": "HaGeZi DoH",
+            "description": "Blocks selected DNS-over-HTTPS provider domains.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh.txt"
+          },
+          {
+            "name": "HaGeZi URL Shorteners",
+            "description": "Blocks selected URL-shortening services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/urlshortener.txt"
+          },
+          {
+            "name": "HaGeZi Anti-Piracy",
+            "description": "Blocks selected domains associated with piracy services.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/anti.piracy.txt"
+          },
+          {
+            "name": "HaGeZi NSFW",
+            "description": "Blocks domains categorized by HaGeZi as not safe for work.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nsfw.txt"
+          },
+          {
+            "name": "HaGeZi No SafeSearch",
+            "description": "A specialized list related to SafeSearch enforcement. Check the project's documentation before using it with Pi-hole.",
+            "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nosafesearch.txt"
+          }
+        ]
+      }
+    ]
+  }
+]

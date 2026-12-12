@@ -1,0 +1,1260 @@
+
+:root {
+    /* Main colors */
+    --bg: #242424;
+    --surface: #2D2D2D;
+    --card: #333333;
+    --card-hover: #3D3D3D;
+
+    /* Borders */
+    --border: #454545;
+    --border-input: #555555;
+    --border-focus: #8888ff;
+
+    /* Buttons */
+    --button-bg: #3d3d3d;
+    --button-hover: #454545;
+    --button-text: #c8c8c8;
+    --copy-button-bg: #8888ff15;
+    --copy-button-hover: #8888ff2a;
+    --copy-button-active: #6a6aca40;
+    --copy-button-border: #8888ff40;
+    --copy-button-border-hover: #8888ff70;
+    --copy-button-border-active: #4f4f9b;
+
+    /* Copied status */
+    --copied-bg: #8888ff1c;
+    --copied-accent: #8888ff40;
+    --copied-text: #8585e4;
+
+    /* Category menu */
+    --category-text: #c8c8c8;
+    --category-text-hover: #ffffff;
+    --category-text-selected: #8888ff;
+    --category-background-hover: #3d3d3d;
+    --category-background-selected: #3b3b3b;
+    --category-arrow: #ecc569;
+    --category-arrow-hover: #e0bd6a;
+    --category-border: #454545;
+
+    /* Text */
+    --text: #c8c8c8;
+    --text-heading: #ffffff;
+    --text-muted: #c5c5c5;
+
+    /* Links */
+    --link: #aeaef5;
+    --link-hover: #9e9efd;
+
+    /* Border radius */
+    --radius-small: 5px;
+    --radius-medium: 8px;
+    --radius-large: 12px;
+
+    /* Pi-hole checker */
+    --pihole-accent: var(--border-focus);
+    --pihole-accent-soft: #8888ff0c;
+    --pihole-accent-border: #8888ff35;
+    --pihole-accent-hover: #8888ff2b;
+    --pihole-accent-text: #b6b6ff;
+    --pihole-input-bg: #202020;
+    --pihole-input-placeholder: #777777;
+    --pihole-shadow: #00000018;
+
+    /* Already added status */
+    --pihole-added-bg: #4caf5012;
+    --pihole-added-border: #4caf5035;
+    --pihole-added-text: #81c784;
+
+    /* Clear button hover */
+    --pihole-clear-hover-bg: #ff666610;
+    --pihole-clear-hover-border: #ff666635;
+    --pihole-clear-hover-text: #fda0a0;
+}
+
+
+/* ==========================================
+   GENERAL
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    font-family: Roboto, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-heading);
+}
+
+p, span, label, li {
+    color: inherit;
+}
+
+small {
+    color: var(--text-muted);
+}
+
+strong, b {
+    color: var(--text-heading);
+}
+
+input, button, textarea, select {
+    color: var(--text);
+}
+
+::selection {
+    background: var(--link);
+    color: var(--bg);
+}
+
+a {
+    color: var(--link);
+    transition: color 0.1s ease;
+}
+
+a:hover {
+    color: var(--link-hover);
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 20px;
+}
+
+.header-inner {
+    max-width: 1260px;
+    margin: auto;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-title {
+    flex: 1;
+    min-width: 200px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 25px;
+    color: var(--text-heading);
+}
+
+header p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   PI-HOLE POPUP
+========================================== */
+
+.pihole-popup-container {
+    
+    position: relative;
+    flex-shrink: 0;
+}
+.external-arrow {
+    font-family: Arial, Helvetica, sans-serif;
+    font-variant-emoji: text;
+    display: inline-block;
+    margin-left: 3px;
+}
+.pihole-popup-trigger {
+    padding: 10px 14px;
+    background: var(--pihole-accent-soft);
+    color: var(--pihole-accent-text);
+
+    border: 1px solid var(--pihole-accent-border);
+    border-radius: var(--radius-medium);
+
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: 0.18s ease;
+}
+
+.pihole-popup-trigger:hover {
+    background: var(--pihole-accent-hover);
+    border-color: var(--pihole-accent);
+}
+
+.pihole-popup-trigger:focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 3px;
+}
+
+
+/* POPUP WINDOW */
+
+.pihole-popup-trigger {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+   
+.pihole-popup {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 40%;
+    transform: translateX(-50%);
+    z-index: 100;
+
+    width: 340px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    padding: 18px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25),
+                0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pihole-popup[hidden] {
+    display: none;
+}
+
+.pihole-popup h3 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    color: var(--text-heading);
+}
+
+
+/* INSTRUCTIONS */
+
+.pihole-instructions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pihole-instructions p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* POPUP BUTTONS */
+
+.pihole-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.pihole-actions button {
+    flex: 1;
+    min-height: 34px;
+    padding: 9px;
+
+    background: var(--button-bg);
+    color: var(--button-text);
+
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-medium);
+
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.18s ease;
+}
+
+.pihole-actions button:hover {
+    background: var(--button-hover);
+    color: var(--text-heading);
+}
+
+
+/* PASTE BUTTON */
+
+#pastePiHole {
+    user-select: none;
+    -webkit-user-select: none;
+    background: var(--pihole-accent-soft);
+    border-color: var(--pihole-accent-border);
+    color: var(--pihole-accent-text);
+}
+
+#pastePiHole:hover {
+    background: var(--pihole-accent-hover);
+    border-color: var(--pihole-accent);
+}
+
+
+/* CLEAR BUTTON */
+
+#clearPiHole {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    padding: 8px;
+    background: var(--button-bg);
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-medium);
+    cursor: pointer;
+    color: var(--button-text);
+    white-space: nowrap;
+}
+
+
+#clearPiHole:hover {
+    background: var(--pihole-clear-hover-bg);
+    border-color: var(--pihole-clear-hover-border);
+    color: var(--pihole-clear-hover-text);
+    
+}
+
+
+#resetCopied {
+    user-select: none;
+    -webkit-user-select: none;
+    padding: 12px;
+    background: var(--button-bg);
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-medium);
+    cursor: pointer;
+    color: var(--button-text);
+    white-space: nowrap;
+}
+
+#resetCopied:hover {
+    background: var(--card-hover);
+}
+
+/* STATUS */
+
+#piholeStatus {
+    display: block;
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   GITHUB LINK
+========================================== */
+
+.github-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 38px;
+    height: 38px;
+    padding: 0;
+
+    color: var(--text-muted);
+    border-radius: var(--radius-medium);
+
+    text-decoration: none;
+    line-height: 0;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease;
+}
+
+.github-link svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.github-link:hover {
+    color: var(--text-heading);
+    background: var(--card-hover);
+}
+
+.github-link:focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   MAIN
+========================================== */
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1260px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* ==========================================
+   TOOLBAR
+========================================== */
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+
+    position: sticky;
+    top: 0;
+    z-index: 3;
+
+    background: var(--bg);
+    padding: 12px 0;
+}
+
+.toolbar::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: -20px;
+    right: -20px;
+    height: 26px;
+    pointer-events: none;
+   
+    background: linear-gradient(
+        to bottom,
+        var(--bg),
+        transparent
+    );
+}
+
+#search {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+
+    border: 1px solid var(--border-input);
+    background: var(--card);
+    color: var(--text);
+
+    border-radius: var(--radius-medium);
+    font-size: 14px;
+}
+
+#search::placeholder {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    color: var(--text-muted);
+}
+
+#search:focus {
+    outline: none;
+    border-color: var(--border-focus);
+}
+
+#resetCopied {
+    padding: 12px;
+    background: var(--button-bg);
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-medium);
+    cursor: pointer;
+    color: var(--button-text);
+    white-space: nowrap;
+}
+
+#resetCopied:hover {
+    background: var(--card-hover);
+}
+
+
+/* ==========================================
+   DIRECTORY LAYOUT
+========================================== */
+
+.directory {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    width: 100%;
+}
+
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+    width: 100%;
+    height: calc(100dvh - 85px);
+    max-height: calc(100dvh - 85px);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: auto;
+    overflow-anchor: none;
+
+    box-sizing: border-box;
+    border-radius: var(--radius-large);
+    padding: 12px;
+
+    position: sticky;
+    top: 85px;
+    align-self: start;
+    z-index: 2;
+
+    scrollbar-gutter: stable;
+
+    --scrollbar-color-thumb: #6161612c;
+    --scrollbar-color-track: transparent;
+
+    scrollbar-width: thin;
+    scrollbar-color:
+        var(--scrollbar-color-thumb)
+        var(--scrollbar-color-track);
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0,
+        black 10px,
+        black 100%,
+        transparent 100%
+    );
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0,
+        black 10px,
+        black calc(100% - 10px),
+        transparent 100%
+    );
+}
+
+.sidebar h2 {
+    user-select: none;
+    -webkit-user-select: none;
+
+    font-size: 14px;
+    color: var(--text-heading);
+    margin: 3px 8px 12px;
+}
+
+
+/* SIDEBAR SCROLLBAR */
+
+@supports selector(::-webkit-scrollbar) {
+
+    .sidebar::-webkit-scrollbar-thumb {
+        background: transparent;
+    }
+
+    .sidebar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .sidebar:hover::-webkit-scrollbar-thumb {
+        background: var(--scrollbar-color-thumb);
+    }
+
+    .sidebar:hover::-webkit-scrollbar-track {
+        background: var(--scrollbar-color-track);
+    }
+
+}
+
+
+/* ==========================================
+   LIST URL POPUP
+========================================== */
+
+.list-popup {
+    user-select: none;
+    -webkit-user-select: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    position: fixed;
+    inset: auto;
+    position-area: block-start;
+    position-try-fallbacks: flip-block;
+
+    padding: 10px 10px 0 12px;
+    box-sizing: border-box;
+
+    background: var(--surface);
+    color: var(--link);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-medium);
+
+    box-shadow: -2px 8px 20px #0000005d;
+    font-size: 13px;
+    pointer-events: none;
+}
+.list-popup,
+.list-popup * {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+.list-popup:not(:popover-open) {
+    display: none;
+}
+
+.list-popup .popup-url {
+    color: var(--link);
+}
+
+.popup-url {
+    margin: 0;
+    overflow-wrap: anywhere;
+    user-select: text;
+}
+.list a {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+/* ==========================================
+   CATEGORY MENU
+========================================== */
+
+#categories {
+     -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    width: 100%;
+    color: var(--category-text);
+}
+
+.menu-item {
+    width: 100%;
+}
+
+.menu-row {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+#categories > button,
+.menu-select,
+.menu-arrow {
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-medium);
+    cursor: pointer;
+    font: inherit;
+}
+
+#categories > button,
+.menu-select {
+    display: block;
+    flex: 1;
+    min-width: 0;
+    padding: 9px 10px;
+    text-align: left;
+    font-size: 13px;
+    color: var(--category-text);
+}
+
+.menu-arrow {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 32px;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--category-arrow);
+}
+
+
+/* CATEGORY DESCRIPTIONS */
+
+.category-description {
+    margin: 6px 0 16px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.category-warning {
+    color: var(--category-arrow-hover);
+    font-weight: 700;
+}
+
+
+/* CATEGORY HOVER */
+
+#categories > button:hover,
+.menu-select:hover,
+.menu-arrow:hover {
+    background: var(--category-background-hover);
+}
+
+
+/* SELECTED CATEGORY */
+
+#categories > button.active,
+.menu-select.active {
+    background: var(--category-background-selected);
+    color: var(--category-text-selected);
+    font-weight: 600;
+}
+
+
+/* NESTED MENUS */
+
+.menu-level {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    margin-left: 10px;
+    padding: 5px 0 5px 8px;
+
+    border-left: 1px solid var(--category-border);
+    border-radius: 0;
+}
+
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+#content {
+    min-width: 0;
+    width: 100%;
+    color: var(--text);
+}
+
+#content > h2 {
+    font-size: 19px;
+    color: var(--text-heading);
+    margin: 0 0 6px;
+}
+
+.result-count {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin: 0 0 16px;
+}
+
+
+/* ==========================================
+   CATEGORY SECTIONS
+========================================== */
+
+.category {
+    margin-bottom: 28px;
+}
+
+.category h3 {
+    font-size: 15px;
+    color: var(--text-heading);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 9px;
+}
+
+
+/* ==========================================
+   BLOCKLIST CARDS
+========================================== */
+
+.list {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-medium);
+    padding: 15px;
+    margin-bottom: 8px;
+    transition: background 0.15s;
+    color: var(--text);
+}
+
+.list h3 {
+    font-size: 15px;
+    margin: 0 0 7px;
+    color: var(--text-heading);
+}
+
+.list p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin: 0 0 12px;
+}
+
+.list a {
+    color: var(--link);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.list a:hover {
+    color: var(--link-hover);
+}
+
+.list button {
+    margin-left: 12px;
+    padding: 6px 10px;
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-small);
+    background: var(--card-hover);
+    color: var(--button-text);
+    cursor: pointer;
+
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.list button:hover {
+    background: var(--button-hover);
+}
+
+
+/* ==========================================
+   COPIED STATUS
+========================================== */
+
+.list.is-copied {
+    position: relative;
+    background: var(--copied-bg);
+    box-shadow: inset 3px 0 0 var(--copied-accent);
+}
+
+.copied-indicator {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+
+    color: var(--copied-text);
+    font-size: 11px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+
+/* REMOVE COPIED STATUS BUTTON */
+
+.list.is-copied .copied-remove {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    margin: 0;
+    padding: 2px 7px;
+
+    width: auto;
+    height: auto;
+
+    background: transparent;
+    border: none;
+
+    color: var(--text-muted);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.list.is-copied .copied-remove:hover {
+    background: var(--copy-button-hover);
+}
+
+
+/* COPIED CARD BUTTON */
+
+.directory #content .list.is-copied > button:not(.copied-remove) {
+    background: var(--copy-button-bg);
+    border-color: var(--copy-button-border);
+}
+
+.directory #content .list.is-copied > button:not(.copied-remove):hover {
+    background: var(--copy-button-hover);
+    border-color: var(--copy-button-border-hover);
+}
+
+.directory #content .list.is-copied > button:not(.copied-remove):active {
+    background: var(--copy-button-active);
+    border-color: var(--copy-button-border-active);
+}
+
+
+/* ==========================================
+   PI-HOLE ALREADY ADDED BADGE
+========================================== */
+.already-added {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 10px;
+    color: var(--pihole-added-text);
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 1;
+    vertical-align: middle;
+    position: relative;
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+
+/* ==========================================
+   EMPTY AND ERROR STATES
+========================================== */
+.empty,
+.error {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 30px;
+    border-radius: var(--radius-medium);
+}
+
+/* NOT FOUND LISTS */
+
+#showMissingPiHole {
+    margin-top: 10px;
+    padding: 7px 10px;
+    background: var(--button-bg);
+    color: var(--text);
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-medium);
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.18s ease;
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+#showMissingPiHole:hover {
+    background: var(--button-hover);
+}
+
+#showMissingPiHole[hidden],
+#missingPiHoleContainer[hidden] {
+    display: none;
+}
+
+#missingPiHoleContainer {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    max-height: 180px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+
+    scrollbar-gutter: stable;
+
+    --scrollbar-color-thumb: #9e9e9e2c;
+    --scrollbar-color-track: transparent;
+
+    scrollbar-width: thin;
+    scrollbar-color:
+        var(--scrollbar-color-thumb)
+        var(--scrollbar-color-track);
+}
+
+/* Chrome, Edge and Safari */
+
+#missingPiHoleContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+#missingPiHoleContainer::-webkit-scrollbar-track {
+    background: var(--scrollbar-color-track);
+}
+
+#missingPiHoleContainer::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-color-thumb);
+    border-radius: 10px;
+}
+
+/* MISSING URL LIST */
+
+#missingPiHoleList {
+    margin: 0;
+    padding: 0 8px 0 20px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    list-style-position: outside;
+}
+
+#missingPiHoleList li {
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+#missingPiHoleList li:last-child {
+    margin-bottom: 0;
+}
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    margin-top: auto;
+    padding: 25px;
+    text-align: center;
+
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+/* CREDITS POPUP */
+
+.credits-popup {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    translate: -50% 0;
+    z-index: 1000;
+
+    width: 300px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 40px);
+
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    padding: 18px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.25),
+        0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.credits-popup[hidden] {
+    display: none;
+}
+.credits-popup[hidden] {
+    display: none;
+}
+
+.credits-popup[hidden] {
+    display: none;
+}
+
+.credits-popup h3 {
+    margin: 0 0 12px;
+    color: var(--text-heading);
+    font-size: 15px;
+}
+
+/* CREDITS BUTTON */
+
+#openCredits {
+    padding: 3px 8px;
+    margin: 3px;
+    margin-top: 10px;
+
+    background: var(--button-bg);
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius-medium);
+
+    color: var(--button-text);
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: 0.18s ease;
+}
+
+
+/* ==========================================
+   CREDITS POPUP
+========================================== */
+
+.credits-popup-container {
+    position: relative;
+    display: inline-block;
+}
+
+.credits-popup {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    translate: -50% 0;
+    z-index: 1000;
+
+    width: 300px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 40px);
+
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 18px;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25),
+                0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.credits-popup[hidden] {
+    display: none;
+}
+
+.credits-popup h3 {
+    margin: 0 0 12px;
+    color: var(--text-heading);
+    font-size: 15px;
+}
+.credits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 12px;
+}
+
+.credits-list li {
+    margin: 6px 0;
+}
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 850px) {
+
+    .header-content {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .header-title {
+        flex: 1 1 calc(100% - 55px);
+        min-width: 0;
+    }
+
+    .github-link {
+        order: 2;
+    }
+
+    .pihole-popup-container {
+        order: 3;
+        flex-basis: 100%;
+    }
+
+    .pihole-popup-trigger {
+        width: 100%;
+    }
+
+    .pihole-popup {
+        left: 0;
+        transform: none;
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+       .directory {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+        max-height: none;
+    }
+
+    .toolbar {
+        flex-wrap: wrap;
+    }
+
+    #search {
+        flex-basis: 100%;
+    }
+
+    #resetCopied {
+        width: 100%;
+    }
+    header {
+        padding: 20px 14px;
+    }
+
+    .header-content {
+        gap: 12px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    .pihole-popup {
+        max-width: 100%;
+    }
+}
+/* fixing site zooming when searching on mobile */
+@media (max-width: 768px) { 
+    input,
+    select,
+    textarea {
+        font-size: 16px !important;
+    }
+}

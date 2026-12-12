@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pi-hole Blocklist Collection</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+
+        <div class="header-content">
+
+            <!-- Website title -->
+            <div class="header-title">
+                <h1>Pi-hole Blocklist Collection</h1>
+                <p>A curated collection of DNS blocklists for Pi-hole.</p>
+            </div>
+
+            <!-- Pi-hole checker popup -->
+            <div class="pihole-popup-container">
+
+                <button
+                    type="button"
+                    id="openPiHolePopup"
+                    class="pihole-popup-trigger"
+                    aria-expanded="false"
+                    aria-controls="piholePopup"
+                >
+                    Check my Pi-hole lists
+                </button>
+
+                <div class="pihole-popup" id="piholePopup" hidden>
+
+                    <div class="pihole-instructions">
+                        <p>1. Open the <strong>Lists</strong> page in your Pi-hole dashboard.</p>
+                        <p>2. Set the display option to <strong>Show all entries</strong>.</p>
+                        <p>3. Press <strong>Ctrl + A</strong> to select the entire page.</p>
+                        <p>4. Press <strong>Ctrl + C</strong> to copy it.</p>
+                        <p>5. Click the button below to check which blocklists you already have added.</p>
+                    </div>
+
+                    <div class="pihole-actions">
+                        <button id="pastePiHole" type="button">
+                            Paste from clipboard
+                        </button>
+
+                        <button id="clearPiHole" type="button">
+                            Clear
+                        </button>
+                    </div>
+
+                    <span id="piholeStatus" aria-live="polite"></span>
+                    <button id="showMissingPiHole" type="button" hidden>
+                        Show not found
+                    </button>
+
+                    <div id="missingPiHoleContainer" hidden>
+                        <ul id="missingPiHoleList"></ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- GitHub link -->
+            <a
+                href="https://github.com/pinchtodebug/blocklist-collection"
+                class="github-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View source on GitHub"
+                title="View source on GitHub"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="27"
+                    height="27"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                >
+                    <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- Search toolbar -->
+    <div class="toolbar">
+
+        <input
+            type="search"
+            id="search"
+            placeholder="Search blocklists..."
+        >
+
+        <button id="resetCopied" type="button">
+            Reset copied
+        </button>
+
+    </div>
+
+    <!-- Blocklist directory -->
+    <div class="directory">
+
+        <aside class="sidebar">
+            <h2>Categories</h2>
+            <nav id="categories"></nav>
+        </aside>
+
+        <div id="content">
+            Loading blocklists...
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <span>
+        It's only a collection. Sources belong to their respective maintainers.
+    </span>
+
+    <div class="credits-popup-container">
+        <button
+            type="button"
+            id="openCredits"
+            aria-expanded="false"
+            aria-controls="creditsPopup"
+        >
+            Credits
+        </button>
+
+        <div
+            class="credits-popup"
+            id="creditsPopup"
+            role="dialog"
+            aria-labelledby="creditsTitle"
+            hidden
+        >
+            <h3 id="creditsTitle">Credits & Sources</h3>
+
+            <ul id="creditsList" class="credits-list">
+                <li>Loading sources...</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
